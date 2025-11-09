@@ -1,0 +1,146 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Atelier - Premium Fashion House</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Luxe Atelier</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="board.html" class="nav-link">Board of Trustees</a>
+                </li>
+                <li class="nav-item">
+                    <a href="events.html" class="nav-link">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Marquee -->
+    <div class="marquee-container">
+        <div class="marquee">
+            <span>🌟 Spring Collection 2024 Now Available | Fashion Week Paris March 15-20 | Exclusive VIP Preview Event | New Sustainable Line Coming Soon 🌟</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Luxe Atelier</h1>
+            <p class="hero-subtitle">Where Elegance Meets Innovation</p>
+            <p class="hero-description">Discover our exclusive collection of haute couture and ready-to-wear fashion that defines modern luxury.</p>
+            <button class="cta-butt
+on" onclick="scrollToSection('featured')">Explore Collection</button>
+        </div>
+        <div class="hero-image">
+            <img src="productimage/a.png" alt="Fashion Hero Image" class="hero-img">
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="featured" class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Featured Collection</h2>
+            <div class="featured-grid">
+                <div class="featured-item" onclick="animateCard(this)">
+                    <div class="featured-image"><img src="productimage/asoebi.jpg" alt="Midnight Elegance"></div>
+                    <h3>Midnight Elegance</h3>
+                    <p>Exquisite evening wear for special occasions</p>
+                </div>
+                <div class="featured-item" onclick="animateCard(this)">
+                    <div class="featured-image"><img src="productimage/kaftan.jpeg" alt="Executive Power"></div>
+                    <h3>Executive Power</h3>
+                    <p>Professional attire that commands respect</p>
+                </div>
+                <div class="featured-item" onclick="animateCard(this)">
+                    <div class="featured-image"><img src="productimage/ankara.jpeg" alt="Urban Chic"></div>
+                    <h3>Urban Chic</h3>
+                    <p>Contemporary casual wear for modern lifestyle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <h2>About Luxe Atelier</h2>
+                <p>Founded with a vision to revolutionize fashion, Luxe Atelier combines traditional craftsmanship with contemporary design. Our commitment to excellence and sustainability drives every creation.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3 id="years-counter">0</h3>
+                        <p>Years of Excellence</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 id="collections-counter">0</h3>
+                   
+     <p>Collections</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 id="clients-counter">0</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxe Atelier</h3>
+                    <p>Defining luxury fashion for the modern world.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="board.html">Board</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📧 balogun.usman@miva.edu.ng</p>
+                    <p>📞 +2347044060102</p>
+                    <p>📍 17 Miva college</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxe Atelier. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

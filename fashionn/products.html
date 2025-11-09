@@ -1,0 +1,215 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Luxe Atelier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Luxe Atelier</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link active">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="board.html" class="nav-link">Board of Trustees</a>
+                </li>
+                <li class="nav-item">
+                    <a href="events.html" class="nav-link">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Marquee -->
+    <div class="marquee-container">
+        <div class="marquee">
+            <span>🌟 Spring Collection 2024 Now Available | Fashion Week Paris March 15-20 | Exclusive VIP Preview Event | New Sustainable Line Coming Soon 🌟</span>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Collections</h1>
+            <p>Discover our exquisite range of fashion pieces</p>
+        </div>
+    </section>
+
+    <!-- Product Categories -->
+    <section class="product-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="filter-btn active" onclick="filterProducts('all')">All</button>
+                <button class="filter-btn" onclick="filterProducts('evening')">Aso Ebi & Evening</button>
+                <button class="filter-btn" onclick="filterProducts('business')">Kaftan & Business</button>
+                <button class="filter-btn" onclick="filterProducts('casual')">Casual & Ankara</button>
+                <button class="filter-btn" onclick="filterProducts('accessories')">Accessories</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Evening Wear -->
+                <div class="product-card" data-category="evening" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/asoebi.jpg" alt="Aso Ebi Gown">
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Aso Ebi</h3>
+                        <p class="product-price">₦450,000</p>
+                        <p class="product-description">Luxurious Aso Ebi gown with gold embellishments and traditional beadwork</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="evening" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/ankara.jpeg" alt="Ankara Evening Dress">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ankara </h3>
+                        <p class="product-price">₦380,000</p>
+                        <p class="product-description">Stunning Ankara evening dress with modern African print designs</p>
+                    </div>
+                </div>
+
+                <!-- Business Wear -->
+                <div class="product-card" data-category="business" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/kaftan.jpeg" alt="Kaftan">
+                    </div>
+                    <div class="product-info">
+                        <h3>Executive Kaftan</h3>
+                        <p class="product-price">₦285,000</p>
+    
+                    <p class="product-description">Premium Kaftan with intricate embroidery perfect for business meetings</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="business" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/ankarapowersuit.jpg" alt="Ankara Suit">
+                    </div>
+                    <div class="product-info">
+                        <h3>Ankara Power Suit</h3>
+                        <p class="product-price">₦195,000</p>
+                        <p class="product-description">Modern Ankara blazer and skirt set for the contemporary Nigerian professional</p>
+                    </div>
+                </div>
+
+                <!-- Casual Wear -->
+                <div class="product-card" data-category="casual" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/aka.webp" alt="Casual Ankara">
+                    </div>
+                    <div class="product-info">
+                        <h3>Casual Ankara Set</h3>
+                        <p class="product-price">₦125,000</p>
+                        <p class="product-description">Vibrant Ankara casual wear perfect for weekend outings and parties</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="casual" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/dashiki.jpg" alt="Dashiki">
+                    </div>
+                    <div class="product-info">
+                        <h3>Modern Dashiki</h3>
+                        <p class="product-price">₦95,000</p>
+                        <p class="product-description">Contemporary Dashiki with bold African prints and comfortable fit</p>
+                    </div>
+                </div>
+
+                <!-- Accessories -->
+                <div class="product-card" data-category="accessories" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/gele.avif" alt="Gele">
+                    </div>
+                    <div class="product-info">
+                        <h3>Premium Gele & Ipele Set</h3>
+                        <p class="product-price">₦75,000</p>
+                        <p class="product-description">Handcrafted Gele and Ipele headtie set with traditional Nigerian designs</p>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="accessories" onclick="showProductDetails(this)">
+                    <div class="product-image">
+                        <img src="productimage/beed.webp" alt="Coral Beads">
+                    </div>
+                    <div class="product-info">
+                        <h3>Coral Beads Collection</h3>
+                        <p class="product-price">₦350,000</p>
+                        <p class="product-description">Exquisite Nigerian coral beads jewelry set for special occasions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Modal -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Product details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxe Atelier</h3>
+                    <p>Defining luxury fashion for the modern world.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="board.html">Board</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📧 balogun.usman@miva.edu.ng</p>
+                    <p>📞 +2347044060102</p>
+                    <p>📍 17 Miva college</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+          
+      <p>&copy; 2024 Luxe Atelier. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
