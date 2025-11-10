@@ -1,0 +1,217 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board of Trustees - Luxe Atelier</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Luxe Atelier</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="products.html" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="board.html" class="nav-link active">Board of Trustees</a>
+                </li>
+                <li class="nav-item">
+                    <a href="events.html" class="nav-link">Events</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Marquee -->
+    <div class="marquee-container">
+        <div class="marquee">
+            <span>🌟 Spring Collection 2024 Now Available | Fashion Week Paris March 15-20 | Exclusive VIP Preview Event | New Sustainable Line Coming Soon 🌟</span>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Board of Trustees</h1>
+            <p>Meet the visionary leaders behind Luxe Atelier</p>
+        </div>
+    </section>
+
+    <!-- Board Members -->
+    <section class="board-section">
+        <div class="container">
+            <div class="board-grid">
+
+                <div class="board-member" onclick="showMemberDetails(this)" data-member="7">
+                    <div class="member-photo">
+                        <img src="images/ebinizer.jpg" alt="Ebenezer Ilori">
+                        <div class="member-overlay">
+                            <p>Click to learn more</p>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Ebenezer Ilori</h3>
+                        <p class="member-title">Cyber Security Specialist</p>
+                        <p class="member-bio">Field of Study: Cyber Security</p>
+                        <p class="member-email">📧 ebenezer.ilori@miva.edu.ng</p>
+                    </div>
+                </div>
+
+                <div class="board-member" onclick="showMemberDetails(this)" data-member="8">
+                    <div class="member-photo">
+                        <img src="images/usman.jpg" alt="Usman Balogun">
+                        <div class="member-overlay">
+                            <p>Click to learn more</p>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Usman Balogun</h3>
+                        <p class="member-title">Cyber Security Specialist</p>
+                        <p class="member-bio">Field of Study: Cyber Security</p>
+                        <p class="member-email">📧 baogun.usman@miva.edu.ng</p>
+                    </div>
+                </div>
+
+                <div class="board-member" onclick="showMemberDetails(this)" data-member="9">
+                    <div class="member-photo">
+                        <img src="images/zoe.jpg" alt="Zoe">
+                        <div class="member-overlay">
+                            <p>Click to learn more</p>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Zoe</h3>
+                        <p class="member-title">Cyber Security Specialist</p>
+                        <p class="member-bio">Field of Study: Cyber Security</p>
+                        <p class="member-email">📧 zoe@miva.edu.ng</p>
+                    </div>
+
+                </div>
+                  <div class="board-member" onclick="showMemberDetails(this)" data-member="9">
+                    <div class="member-photo">
+                        <img src="images/henry.jpg" alt="Zoe">
+                        <div class="member-overlay">
+                            <p>Click to learn more</p>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Hungwa Henry Henter</h3>
+                        <p class="member-title">Cyber Security Specialist</p>
+                        <p class="member-bio">Field of Study: Cyber Security</p>
+                        <p class="member-email">📧 zoe@miva.edu.ng</p>
+                    </div>
+                </div>
+
+
+                <!-- simi -->
+            
+                  <div class="board-member" onclick="showMemberDetails(this)" data-member="9">
+                    <div class="member-photo">
+                        <img src="images/dara.jpg" alt="Zoe">
+                        <div class="member-overlay">
+                            <p>Click to learn more</p>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                        <h3>Oluwadarasimi Taiwo-Balogun</h3>
+                        <p class="member-title">Cyber Security Specialist</p>
+                        <p class="member-bio">Field of Study: Cyber Security</p>
+                        <p class="member-email">📧 oluwadarasimi.taiwo-balogun@miva.edu.ng</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Details Modal -->
+    <div id="member-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeMemberModal()">&times;</span>
+            <div id="member-modal-body">
+                <!-- Member details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Company Values -->
+    <section class="values-section">
+        <div class="container">
+            <h2>Our Values</h2>
+            <div class="values-grid">
+                <div class="value-item" onclick="animateValue(this)">
+                    <div class="value-icon">🎨</div>
+                    <h3>Innovation</h3>
+                    <p>Pushing boundaries in fashion design and technology</p>
+                </div>
+                <div class="value-item" onclick="animateValue(this)">
+                    <div class="value-icon">🌱</div>
+                    <h3>Sustainability</h3>
+                    <p>Committed to ethical and environmental responsibility</p>
+                </div>
+                <div class="value-item" onclick="animateValue(this)">
+                    <div class="value-icon">✨</div>
+                    <h3>Excellence</h3>
+                    <p>Uncompromising quality in every piece we create</p>
+                </div>
+                <div class="value-item" onclick="animateValue(this)">
+                    <div class="value-icon">🤝</div>
+                    <h3>Integrity</h3>
+                    <p>Building trust through transparency and authenticity</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Luxe Atelier</h3>
+                    <p>Defining luxury fashion for the modern world.</p>
+                </div>
+                <div class="footer-section">
+ 
+                   <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="board.html">Board</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📧 balogun.usman@miva.edu.ng</p>
+                    <p>📞 +2347044060102</p>
+                    <p>📍 17 Miva college</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Luxe Atelier. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
